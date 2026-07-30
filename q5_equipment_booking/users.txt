@@ -1,0 +1,5 @@
+alice:sunflower1
+bob:blue_river2
+carol:granite77
+dave:pinecone9
+erin:quartz42
